@@ -217,13 +217,13 @@ window.MathJax = {
   <!-- ======================= 題目切換按鈕 ======================= -->
   <div class="tabs" role="tablist" aria-label="題目切換">
     <button class="tab active" type="button" role="tab"
-            aria-selected="true" data-target="p1">T1 平方和</button>
+            aria-selected="true" data-target="p1">T1 square</button>
     <button class="tab" type="button" role="tab"
-            aria-selected="false" data-target="p2">T2 冒泡排序</button>
+            aria-selected="false" data-target="p2">T2 bubble</button>
     <button class="tab" type="button" role="tab"
-            aria-selected="false" data-target="p3">T3 俄羅斯方塊</button>
+            aria-selected="false" data-target="p3">T3 tetris</button>
     <button class="tab" type="button" role="tab"
-            aria-selected="false" data-target="p4">T4 區間</button>
+            aria-selected="false" data-target="p4">T4 interval</button>
   </div>
 
   <!-- ======================= T1 ======================= -->
@@ -349,7 +349,7 @@ window.MathJax = {
 
     <h3>【輸出格式】</h3>
     <p>輸出到標準輸出 (stdout) 中。</p>
-    <p>依照執行操作的次序，輸出若干行：</p>
+    <p>按照執行操作的次序，輸出若干行：</p>
     <ul>
       <li>假如在第 $i$ 輪排序中需要交換第 $j,j+1$ 個元素，那麼輸出一行，兩個整數表示 $i,j$ 的值，以空格分隔。</li>
     </ul>
@@ -414,7 +414,7 @@ window.MathJax = {
 
   <!-- ======================= T3 ======================= -->
   <article class="problem" id="p3" role="tabpanel" hidden>
-    <h2><span class="idx">T3 - </span>俄羅斯方塊</h2>
+    <h2><span class="idx">T3 -</span>俄羅斯方塊</h2>
 
     <table class="meta">
       <tr>
@@ -432,7 +432,7 @@ window.MathJax = {
     </table>
 
     <h3>【題目描述】</h3>
-    <p>俄羅斯方塊是一款經典的遊戲。玩家控制一系列不同形狀的方塊從遊戲畫面頂端逐步向下落下。玩家可以透過左右移動和旋轉方塊的方式，在畫面下方排列完整的水平行。</p>
+    <p>俄羅斯方塊是一款經典的遊戲。玩家控制一系列不同形狀的方塊從遊戲畫面頂端逐步向下落下。玩家可以透過左右移動和旋轉方塊的方式，在畫面下方排列出完整的水平行。</p>
     <p>當一整行都被<strong>填滿</strong>時，該行就會被消除。</p>
     <p>小 K 在玩這個遊戲時對成績不滿意，因此他下載了一個外掛程序。他可以在任何時候開啟這個程序，而這個程序會在一個特定的列中填滿方塊。遊戲的畫面有 $n$ 行 $m$ 列。他希望知道他在某個時刻使用外掛程序時，最多能夠消除多少行。注意：目前可能有已被填滿的行，這些行也應被計入答案中。</p>
     <p>形式化地，記 $a[i][j]\in\{0,1\}$ 為第 $i$ 行第 $j$ 列的<strong>狀態</strong>：$a[i][j]=1$ 表示它已被填滿，否則表示它為空。小 K 可以選擇它的某一列 $p\in [1,m]$，外掛程序會令 $a[1][p],a[2][p],a[3][p],\ldots,a[n][p]$ 為 $1$。</p>
@@ -513,7 +513,7 @@ window.MathJax = {
 
   <!-- ======================= T4 ======================= -->
   <article class="problem" id="p4" role="tabpanel" hidden>
-    <h2><span class="idx">T4 - </span>區間</h2>
+    <h2><span class="idx">T4 -webkit-font-smoothing</span>區間</h2>
 
     <table class="meta">
       <tr>
@@ -537,7 +537,7 @@ window.MathJax = {
     <p>他希望研究 $S(l,r)$ 與 $m,k$ 的關係，於是他提出了以下兩個問題：</p>
     <ul>
       <li>對於所有滿足 $S(l,r)\ge m$ 的區間和，找出數值最小的 $S(l,r)$。</li>
-      <li>計算有多少個<strong>不同</strong>的區間 $[l,r]$ 滿足 $\lvert S(l,r)-m\rvert\le k$。稱兩區間 $[l_1,r_1],[l_2,r_2]$ 是<strong>不同</strong>的，當且僅當 $l_1\ne r_1$ 或 $l_2\ne r_2$。</li>
+      <li>計算有多少個<strong>不同</strong>的區間 $[l,r]$ 滿足 $\lvert S(l,r)-m\rvert\le k$。稱兩個區間 $[l_1,r_1],[l_2,r_2]$ 是<strong>不同</strong>的，當且僅當 $l_1\ne r_1$ 或 $l_2\ne r_2$。</li>
     </ul>
     <p>你的任務是回答他的兩個問題。</p>
 
@@ -549,7 +549,7 @@ window.MathJax = {
     <h3>【輸出格式】</h3>
     <p>輸出到標準輸出 (stdout) 中。</p>
     <p>輸出一行，兩個整數，分別表示小 Q 的兩個問題的答案，以空格分隔。</p>
-    <p>對於每個測試點，如果你輸出的兩個整數都正確，你可以得到該測試點 $100\%$ 的分數；如果你輸出的第一個或第二個整數正確，你能獲得該測試點 $50\%$ 的分數；但如果你的輸出格式錯誤，你不能得到任何分數。</p>
+    <p>對於每個測試點，如果你輸出的兩個整數均正確，你能獲得該測試點 $100\%$ 的分數；如果你輸出的第一個或第二個整數正確，你能獲得該測試點 $50\%$ 的分數；但如果你的輸出格式錯誤，你不能獲得任何分數。</p>
 
     <h3>【樣例 1 輸入】</h3>
     <div class="sample-box">
